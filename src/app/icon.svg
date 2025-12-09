@@ -1,0 +1,23 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Brown background matching theme -->
+  <rect width="32" height="32" rx="6" fill="#8B6F47"/>
+  <!-- Chef hat icon -->
+  <g transform="translate(6, 4)">
+    <!-- Chef hat base -->
+    <path d="M10 18C10 19.1 9.1 20 8 20H12C10.9 20 10 19.1 10 18V16H10V18Z" fill="white" opacity="0.95"/>
+    <!-- Chef hat top -->
+    <path d="M10 8C10 6.9 10.9 6 12 6C13.1 6 14 6.9 14 8V16H10V8Z" fill="white"/>
+    <!-- Chef hat pleats -->
+    <path d="M10 8L8 10L10 12L12 10L10 8Z" fill="#8B6F47" opacity="0.3"/>
+    <path d="M14 8L12 10L14 12L16 10L14 8Z" fill="#8B6F47" opacity="0.3"/>
+    <!-- Chef hat band -->
+    <rect x="8" y="16" width="4" height="2" fill="#D4A574" opacity="0.8"/>
+  </g>
+  <!-- Shopping bag icon -->
+  <g transform="translate(18, 12)">
+    <path d="M6 4L4 10H10L8 4H6Z" fill="white" opacity="0.9"/>
+    <path d="M4 10V22C4 23.1 4.9 24 6 24H8C9.1 24 10 23.1 10 22V10H4Z" fill="white"/>
+    <path d="M5 12H9M5 15H9M5 18H9" stroke="#8B6F47" stroke-width="0.8" stroke-linecap="round"/>
+  </g>
+</svg>
+

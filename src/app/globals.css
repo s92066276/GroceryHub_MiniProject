@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 12%;
+
+    --primary: 30 35% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 30 15% 95%;
+    --secondary-foreground: 0 0% 12%;
+
+    --muted: 30 10% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 30 25% 92%;
+    --accent-foreground: 0 0% 12%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 10% 88%;
+    --input: 30 10% 88%;
+    --ring: 30 35% 45%;
+    
+    --chart-1: 30 35% 45%;
+    --chart-2: 30 30% 55%;
+    --chart-3: 30 25% 65%;
+    --chart-4: 30 20% 50%;
+    --chart-5: 30 40% 40%;
+    
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 12%;
+    --sidebar-primary: 30 35% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 30 15% 95%;
+    --sidebar-accent-foreground: 0 0% 12%;
+    --sidebar-border: 30 10% 88%;
+    --sidebar-ring: 30 35% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    background: 
+      radial-gradient(ellipse at top, hsl(30 35% 45% / 0.03) 0%, transparent 50%),
+      radial-gradient(ellipse at bottom right, hsl(30 30% 50% / 0.02) 0%, transparent 50%),
+      radial-gradient(ellipse at bottom left, hsl(30 25% 55% / 0.02) 0%, transparent 50%),
+      hsl(0 0% 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-2xl hover:shadow-primary/20 hover:-translate-y-0.5;
+  }
+  
+  .glass-effect {
+    @apply bg-card/95 backdrop-blur-sm border border-border/60 shadow-sm;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary via-amber-700 to-amber-800 bg-clip-text text-transparent;
+  }
+
+  .glow-effect {
+    box-shadow: 0 0 30px hsl(var(--primary) / 0.3);
+  }
+
+  .modern-card {
+    @apply bg-card border border-border/60 rounded-2xl shadow-lg shadow-black/5;
+  }
+
+  .smooth-transition {
+    @apply transition-all duration-200 ease-in-out;
+  }
+}
